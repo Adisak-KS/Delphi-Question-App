@@ -1,0 +1,4 @@
+A. TEdit
+B. TLabel
+C. TButton
+D. TCheckBox

@@ -1,0 +1,4 @@
+A. Application.Terminate;
+B. EndProgram;
+C. Stop;
+D. Exit();

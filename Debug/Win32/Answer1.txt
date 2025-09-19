@@ -1,0 +1,4 @@
+﻿A. Integer
+B. Real
+C. String
+D. Boolean
